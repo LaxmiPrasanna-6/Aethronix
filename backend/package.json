@@ -1,0 +1,30 @@
+{
+  "name": "smart-resource-allocation-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "supabase:types": "supabase gen types typescript --project-id YOUR_PROJECT_ID > lib/types/database.types.ts"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^5.2.0",
+    "@supabase/ssr": "^0.4.0",
+    "@supabase/supabase-js": "^2.44.0",
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "svix": "^1.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "dotenv": "^17.4.2",
+    "pg": "^8.20.0",
+    "supabase": "^1.180.0",
+    "typescript": "^5.4.0"
+  }
+}
